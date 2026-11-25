@@ -1,0 +1,302 @@
+/* 全局样式：与 design/design-system.md 的数值一一对应 */
+:root {
+  --brand: #2e7d6b;
+  --brand-700: #245f51;
+  --brand-100: #e6f3ef;
+  --accent: #f2a03d;
+  --accent-100: #fdf1df;
+  --t1: #16211e;
+  --t2: #3c4a45;
+  --t3: #7a8a84;
+  --t4: #b4c0bb;
+  --line: #e4eae7;
+  --bg: #f4f7f5;
+  --ok: #2f9e5e;
+  --warn: #d99215;
+  --danger: #cf4b45;
+  --info: #3b7dc4;
+  --shadow: 0 1px 2px rgba(22, 33, 30, 0.05), 0 6px 18px rgba(22, 33, 30, 0.05);
+  /* Element Plus 主题色对齐品牌色 */
+  --el-color-primary: #2e7d6b;
+  --el-color-primary-light-3: #5c9c8d;
+  --el-color-primary-light-5: #8bbbb0;
+  --el-color-primary-light-7: #bad9d3;
+  --el-color-primary-light-8: #d1e6e1;
+  --el-color-primary-light-9: #e8f2ef;
+  --el-color-primary-dark-2: #245f51;
+  --el-color-success: #2f9e5e;
+  --el-color-warning: #d99215;
+  --el-color-danger: #cf4b45;
+  --el-color-info: #7a8a84;
+  --el-border-radius-base: 6px;
+  --el-font-size-base: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', system-ui, sans-serif;
+  color: var(--t2);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 数字统一等宽，金额列右对齐时不跳动 */
+.nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.page-head {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+.page-head h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--t1);
+}
+.page-head p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--t3);
+}
+.page-head .right {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  padding: 18px;
+}
+.card + .card {
+  margin-top: 16px;
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  margin-bottom: 14px;
+}
+.card-head h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--t1);
+}
+.card-head .right {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* 指标卡 */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+.metric {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.metric .icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 17px;
+  font-weight: 600;
+  background: var(--brand-100);
+  color: var(--brand);
+}
+.metric .icon.orange {
+  background: var(--accent-100);
+  color: #c97d18;
+}
+.metric .icon.blue {
+  background: rgba(59, 125, 196, 0.1);
+  color: var(--info);
+}
+.metric .icon.green {
+  background: rgba(47, 158, 94, 0.1);
+  color: var(--ok);
+}
+.metric .value {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--t1);
+  line-height: 1.15;
+}
+.metric .label {
+  font-size: 12px;
+  color: var(--t3);
+  margin-top: 2px;
+}
+
+/* 搜索区：白色卡片，下拉宽度 220px */
+.filters {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+.filters .el-select,
+.filters .el-input {
+  width: 220px;
+}
+.filters .el-date-editor {
+  width: 260px;
+}
+.filters .grow {
+  flex: 1;
+}
+
+/* 表格：表头不固定宽度，按内容自适应 */
+.el-table {
+  font-size: 14px;
+}
+.el-table th.el-table__cell {
+  background: #f7faf8 !important;
+  color: var(--t2);
+  font-weight: 600;
+  font-size: 13px;
+  height: 44px;
+}
+.el-table td.el-table__cell {
+  height: 52px;
+  border-bottom: 1px solid #eff3f1;
+}
+.el-table .cell {
+  line-height: 1.5;
+}
+.el-table__inner-wrapper::before {
+  display: none;
+}
+
+.money {
+  color: var(--accent);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.sub-text {
+  font-size: 12px;
+  color: var(--t3);
+  margin-top: 2px;
+}
+.pager {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 14px;
+}
+
+/* 胶囊标签 */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 10px;
+  border-radius: 11px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.pill.success {
+  background: rgba(47, 158, 94, 0.1);
+  color: var(--ok);
+}
+.pill.warning {
+  background: rgba(217, 146, 21, 0.13);
+  color: #b87a0c;
+}
+.pill.danger {
+  background: rgba(207, 75, 69, 0.1);
+  color: var(--danger);
+}
+.pill.info {
+  background: rgba(59, 125, 196, 0.1);
+  color: var(--info);
+}
+.pill.default {
+  background: #f1f5f3;
+  color: var(--t3);
+}
+.pill.brand {
+  background: rgba(46, 125, 107, 0.1);
+  color: var(--brand);
+}
+
+/* 名额进度条 */
+.bar {
+  height: 6px;
+  border-radius: 3px;
+  background: #edf1ef;
+  overflow: hidden;
+  width: 88px;
+  display: inline-block;
+  vertical-align: middle;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--brand);
+}
+.bar i.warn {
+  background: var(--accent);
+}
+.bar i.full {
+  background: var(--danger);
+}
+
+/* 弹窗圆角与头部 */
+.el-dialog {
+  border-radius: 14px;
+}
+.el-dialog__header {
+  border-bottom: 1px solid #eff3f1;
+  padding: 16px 22px;
+  margin-right: 0;
+}
+.el-dialog__title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--t1);
+}
+.el-dialog__body {
+  padding: 20px 24px;
+}
+.el-dialog__footer {
+  border-top: 1px solid #eff3f1;
+  padding: 14px 22px;
+}
+
+/* 登录页与门户都没用 Element 的容器，给个滚动兜底 */
+.scroll-y {
+  overflow-y: auto;
+}

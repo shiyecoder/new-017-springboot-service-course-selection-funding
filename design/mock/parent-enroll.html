@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>我的选课 · 课后服务</title><link rel="stylesheet" href="base.css">
+<style>
+ .warnbar{background:rgba(242,160,61,.12);border:1px solid rgba(242,160,61,.3);border-radius:10px;padding:12px 16px;font-size:13px;color:#8A5A11;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+ .row{background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:16px 18px;display:flex;align-items:center;gap:16px;margin-bottom:13px}
+ .row .th{width:76px;height:58px;border-radius:8px;background:linear-gradient(135deg,#CFE3DA,#7FB4A0);flex:0 0 76px}
+ .row .info{flex:1;min-width:0}
+ .row .info h3{font-size:15px;color:var(--t1);font-weight:600}
+ .row .info p{font-size:12px;color:var(--t3);margin-top:5px}
+ .row .amt{text-align:right;min-width:110px}
+ .row .amt b{color:var(--accent);font-size:17px;font-variant-numeric:tabular-nums}
+ .row .amt span{display:block;font-size:12px;color:var(--t3);margin-top:4px}
+</style></head>
+<body>
+<div id="pcontent">
+  <div style="display:flex;align-items:center;margin-bottom:18px">
+    <div><h1 style="font-size:22px;color:var(--t1);font-weight:600">我的选课</h1>
+      <p style="font-size:13px;color:var(--t3);margin-top:6px">王梓萱 · 三年级(2)班　本学期已选 2 门课程</p></div>
+    <div style="margin-left:auto"><button class="btn pri">去缴费（¥374.00）</button></div>
+  </div>
+
+  <div class="warnbar">⚠ 您为「王梓萱」选择了 <b>周四 15:40</b> 的「硬笔书法」，与已选「趣味编程」时段冲突，系统已拦截该次选课。</div>
+
+  <div class="row">
+    <div class="th"></div>
+    <div class="info"><h3>趣味编程 · Scratch</h3>
+      <p>周明远 · 每周四 15:40-16:20 · 共 16 课时 · 选课时间 2026-02-18 09:12</p></div>
+    <div class="amt"><b>¥192.00</b><span><span class="tag ok">已缴费</span></span></div>
+    <div style="display:flex;gap:8px"><button class="btn sm">查看课表</button><button class="btn sm">退课</button></div>
+  </div>
+
+  <div class="row">
+    <div class="th" style="background:linear-gradient(135deg,#E8DCC0,#C9B183)"></div>
+    <div class="info"><h3>国画启蒙</h3>
+      <p>陈雅琴 · 每周二 15:40-16:20 · 共 14 课时 · 选课时间 2026-02-20 10:05</p></div>
+    <div class="amt"><b>¥182.00</b><span><span class="tag info">已减免 ¥28.00</span></span></div>
+    <div style="display:flex;gap:8px"><button class="btn sm">查看课表</button><button class="btn sm">退课</button></div>
+  </div>
+
+  <div class="row">
+    <div class="th" style="background:linear-gradient(135deg,#CBD8E8,#8FA9C9)"></div>
+    <div class="info"><h3>校园篮球训练营</h3>
+      <p>赵启明 · 每周三 16:30-17:10 · 共 18 课时 · 加入候补 2026-03-02 11:15</p></div>
+    <div class="amt"><b>¥180.00</b><span><span class="tag warn">候补第 3 位</span></span></div>
+    <div style="display:flex;gap:8px"><button class="btn sm">退出候补</button></div>
+  </div>
+
+  <div class="row" style="opacity:.72">
+    <div class="th" style="background:linear-gradient(135deg,#E3D3DE,#B99BB0)"></div>
+    <div class="info"><h3>合唱团进阶</h3>
+      <p>何雨欣 · 每周五 15:40-16:20 · 共 16 课时 · 退课时间 2026-03-18 09:15</p></div>
+    <div class="amt"><b>¥128.00</b><span><span class="tag def">已退课</span></span></div>
+    <div style="display:flex;gap:8px"><button class="btn sm">重新选课</button></div>
+  </div>
+</div>
+<script src="shell.js"></script><script>Shell.parent('myenroll')</script>
+</body></html>

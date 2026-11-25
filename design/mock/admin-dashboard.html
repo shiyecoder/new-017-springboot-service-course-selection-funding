@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>教务工作台 · 课后服务</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  .dash{display:grid;grid-template-rows:82px 1fr 1fr;gap:14px;height:calc(100vh - 96px)}
+  .chart{background:#fff;border-radius:10px;box-shadow:var(--shadow);padding:14px 16px;display:flex;flex-direction:column;min-height:0}
+  .chart h3{font-size:14px;font-weight:600;color:var(--t1);display:flex;align-items:center}
+  .chart h3 span{margin-left:auto;font-size:12px;color:var(--t3);font-weight:400}
+  .row3{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:14px;min-height:0}
+  .row2{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:14px;min-height:0}
+  .legend{display:flex;gap:12px;font-size:12px;color:var(--t3);margin-top:auto;padding-top:6px}
+  .legend i{width:8px;height:8px;border-radius:2px;display:inline-block;margin-right:4px}
+  .hb{display:flex;align-items:center;gap:10px;font-size:13px;margin-bottom:11px}
+  .hb .n{width:64px;color:var(--t2)}
+  .hb .track{flex:1;height:8px;background:#F1F5F3;border-radius:4px;overflow:hidden}
+  .hb .track i{display:block;height:100%;background:linear-gradient(90deg,#5FB29B,#2E7D6B);border-radius:4px}
+  .hb .v{width:46px;text-align:right;color:var(--t3);font-size:12px}
+</style>
+</head>
+<body>
+<div class="shell">
+  <aside class="side" id="side"></aside>
+  <div class="main">
+    <header class="top" id="top"></header>
+    <div class="content">
+      <div class="dash">
+        <div class="metrics">
+          <div class="metric"><div class="ic">课</div><div><div class="v nums">38</div><div class="k">本学期开课数</div></div></div>
+          <div class="metric"><div class="ic b">选</div><div><div class="v nums">1,286</div><div class="k">选课人次</div></div></div>
+          <div class="metric"><div class="ic o">缴</div><div><div class="v nums">¥86,420</div><div class="k">已收课时费</div></div></div>
+          <div class="metric"><div class="ic g">减</div><div><div class="v nums">47</div><div class="k">减免通过人数</div></div></div>
+        </div>
+
+        <div class="row3">
+          <div class="chart">
+            <h3>近 12 周选课人次趋势<span>单位：人次</span></h3>
+            <svg viewBox="0 0 560 150" width="100%" height="100%" preserveAspectRatio="none" style="margin-top:8px">
+              <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#2E7D6B" stop-opacity=".22"/><stop offset="100%" stop-color="#2E7D6B" stop-opacity="0"/></linearGradient></defs>
+              <g stroke="#EFF3F1" stroke-width="1">
+                <line x1="0" y1="30" x2="560" y2="30"/><line x1="0" y1="70" x2="560" y2="70"/><line x1="0" y1="110" x2="560" y2="110"/>
+              </g>
+              <path d="M0,120 L50,104 L100,112 L150,86 L200,74 L250,88 L300,58 L350,44 L400,62 L450,38 L500,30 L550,22 L550,150 L0,150 Z" fill="url(#g1)"/>
+              <polyline points="0,120 50,104 100,112 150,86 200,74 250,88 300,58 350,44 400,62 450,38 500,30 550,22" fill="none" stroke="#2E7D6B" stroke-width="2.4" stroke-linejoin="round"/>
+              <g fill="#fff" stroke="#2E7D6B" stroke-width="2">
+                <circle cx="200" cy="74" r="3.2"/><circle cx="300" cy="58" r="3.2"/><circle cx="450" cy="38" r="3.2"/><circle cx="550" cy="22" r="3.2"/>
+              </g>
+            </svg>
+            <div class="legend"><span><i style="background:#2E7D6B"></i>选课人次</span><span>峰值出现在第 5 周（选课截止前）</span></div>
+          </div>
+
+          <div class="chart">
+            <h3>各类别选课占比</h3>
+            <svg viewBox="0 0 160 160" width="100%" height="150" style="margin-top:4px">
+              <circle cx="80" cy="80" r="56" fill="none" stroke="#EDF1EF" stroke-width="20"/>
+              <circle cx="80" cy="80" r="56" fill="none" stroke="#2E7D6B" stroke-width="20" stroke-dasharray="140 352" transform="rotate(-90 80 80)"/>
+              <circle cx="80" cy="80" r="56" fill="none" stroke="#F2A03D" stroke-width="20" stroke-dasharray="96 352" stroke-dashoffset="-140" transform="rotate(-90 80 80)"/>
+              <circle cx="80" cy="80" r="56" fill="none" stroke="#3B7DC4" stroke-width="20" stroke-dasharray="70 352" stroke-dashoffset="-236" transform="rotate(-90 80 80)"/>
+              <circle cx="80" cy="80" r="56" fill="none" stroke="#9BC7B7" stroke-width="20" stroke-dasharray="46 352" stroke-dashoffset="-306" transform="rotate(-90 80 80)"/>
+              <text x="80" y="76" text-anchor="middle" font-size="20" font-weight="600" fill="#16211E">38</text>
+              <text x="80" y="94" text-anchor="middle" font-size="11" fill="#7A8A84">门课程</text>
+            </svg>
+            <div class="legend" style="flex-wrap:wrap;gap:8px">
+              <span><i style="background:#2E7D6B"></i>体育 37%</span><span><i style="background:#F2A03D"></i>艺术 26%</span>
+              <span><i style="background:#3B7DC4"></i>科技 19%</span><span><i style="background:#9BC7B7"></i>其他 18%</span>
+            </div>
+          </div>
+
+          <div class="chart">
+            <h3>缴费状态分布</h3>
+            <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px">
+              <div class="hb"><span class="n">已缴</span><span class="track"><i style="width:82%"></i></span><span class="v nums">1,054</span></div>
+              <div class="hb"><span class="n">未缴</span><span class="track"><i style="width:9%;background:#F2A03D"></i></span><span class="v nums">112</span></div>
+              <div class="hb"><span class="n">已减免</span><span class="track"><i style="width:6%;background:#3B7DC4"></i></span><span class="v nums">73</span></div>
+              <div class="hb"><span class="n">已退</span><span class="track"><i style="width:4%;background:#B4C0BB"></i></span><span class="v nums">47</span></div>
+            </div>
+            <div class="legend">欠费率 8.7%，低于上学期 12.4%</div>
+          </div>
+        </div>
+
+        <div class="row2">
+          <div class="chart">
+            <h3>每周上课节次分布</h3>
+            <svg viewBox="0 0 260 120" width="100%" height="100%" style="margin-top:6px">
+              <g fill="#2E7D6B">
+                <rect x="10" y="52" width="22" height="60" rx="3"/><rect x="46" y="40" width="22" height="72" rx="3"/>
+                <rect x="82" y="62" width="22" height="50" rx="3"/><rect x="118" y="34" width="22" height="78" rx="3"/>
+                <rect x="154" y="48" width="22" height="64" rx="3"/><rect x="190" y="76" width="22" height="36" rx="3" opacity=".55"/>
+              </g>
+              <g font-size="10" fill="#7A8A84" text-anchor="middle">
+                <text x="21" y="124">周一</text><text x="57" y="124">周二</text><text x="93" y="124">周三</text>
+                <text x="129" y="124">周四</text><text x="165" y="124">周五</text><text x="201" y="124">周六</text>
+              </g>
+              <line x1="0" y1="112" x2="260" y2="112" stroke="#E4EAE7"/>
+            </svg>
+            <div class="legend">周四排课最满，共 12 门</div>
+          </div>
+
+          <div class="chart">
+            <h3>教师课时排行<span>前 5 名</span></h3>
+            <div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+              <div class="hb"><span class="n">周明远</span><span class="track"><i style="width:100%"></i></span><span class="v nums">42h</span></div>
+              <div class="hb"><span class="n">陈雅琴</span><span class="track"><i style="width:86%"></i></span><span class="v nums">36h</span></div>
+              <div class="hb"><span class="n">林之遥</span><span class="track"><i style="width:71%"></i></span><span class="v nums">30h</span></div>
+              <div class="hb"><span class="n">赵启明</span><span class="track"><i style="width:57%"></i></span><span class="v nums">24h</span></div>
+              <div class="hb"><span class="n">何雨欣</span><span class="track"><i style="width:48%"></i><span></span></span><span class="v nums">20h</span></div>
+            </div>
+          </div>
+
+          <div class="chart">
+            <h3>待办事项<span>3 项待处理</span></h3>
+            <table style="margin-top:-2px">
+              <tbody>
+                <tr><td style="border-bottom:1px solid #EFF3F1"><b style="color:var(--t1);font-weight:500">减免申请待审</b><div class="sub">张一诺等 8 人 · 低保证明已上传</div></td>
+                    <td class="c" style="width:88px"><span class="tag warn">8 条</span></td><td class="r" style="width:64px"><span class="link">去处理</span></td></tr>
+                <tr><td><b style="color:var(--t1);font-weight:500">课程待审核</b><div class="sub">外聘机构提交 3 门新课</div></td>
+                    <td class="c"><span class="tag warn">3 条</span></td><td class="r"><span class="link">去处理</span></td></tr>
+                <tr><td style="border-bottom:none"><b style="color:var(--t1);font-weight:500">课时待确认</b><div class="sub">第 6 周 4 次课未确认，影响结算</div></td>
+                    <td class="c"><span class="tag info">4 条</span></td><td class="r"><span class="link">去处理</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="shell.js"></script>
+<script>Shell.admin('dashboard', '教务工作台')</script>
+</body>
+</html>

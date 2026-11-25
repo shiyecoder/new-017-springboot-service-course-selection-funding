@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>登录 · 课后服务选课与经费管理</title><link rel="stylesheet" href="base.css">
+<style>
+ body{background:#F6F3EC;display:grid;place-items:center;min-height:100vh}
+ .wrap{width:1000px;height:560px;background:#fff;border-radius:18px;box-shadow:0 24px 64px rgba(22,33,30,.12);display:flex;overflow:hidden}
+ .left{flex:1.05;background:linear-gradient(150deg,#245F51 0%,#2E7D6B 55%,#3E9A83 100%);position:relative;color:#fff;padding:38px 40px;display:flex;flex-direction:column}
+ .left:after{content:"";position:absolute;right:-70px;bottom:-90px;width:280px;height:280px;border-radius:50%;background:rgba(242,160,61,.16)}
+ .left:before{content:"";position:absolute;left:-40px;top:120px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.07)}
+ .brand{display:flex;align-items:center;gap:11px;font-size:17px;font-weight:600;position:relative}
+ .brand .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#F2A03D,#E07B24);display:grid;place-items:center;font-weight:700}
+ .left h1{font-size:29px;line-height:1.45;font-weight:600;margin-top:52px;position:relative;letter-spacing:.5px}
+ .left p{font-size:13px;line-height:2;opacity:.8;margin-top:14px;max-width:330px;position:relative}
+ .stat{display:flex;gap:34px;margin-top:auto;position:relative}
+ .stat div b{font-size:22px;display:block;font-variant-numeric:tabular-nums}
+ .stat div span{font-size:12px;opacity:.72}
+ .right{flex:1;padding:46px 48px;display:flex;flex-direction:column;justify-content:center}
+ .right h2{font-size:21px;color:var(--t1);font-weight:600}
+ .right .sub{font-size:13px;color:var(--t3);margin-top:8px;margin-bottom:26px}
+ .f{margin-bottom:16px}
+ .f label{display:block;font-size:12px;color:var(--t3);margin-bottom:7px}
+ .f .inp{height:44px;border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;padding:0 14px;font-size:14px;color:var(--t4);background:#FBFDFC}
+ .f .inp.on{border-color:var(--brand);background:#fff;color:var(--t1);box-shadow:0 0 0 3px rgba(46,125,107,.10)}
+ .row{display:flex;align-items:center;font-size:13px;color:var(--t3);margin:2px 0 20px}
+ .row .cb{width:15px;height:15px;border-radius:4px;border:1.5px solid var(--brand);background:var(--brand);color:#fff;display:inline-grid;place-items:center;font-size:10px;margin-right:6px}
+ .row a{margin-left:auto;color:var(--brand)}
+ .btn{height:44px;width:100%;justify-content:center;font-size:15px}
+ .demo{margin-top:22px;font-size:12px;color:var(--t3);line-height:1.9;background:#F7FAF8;border-radius:8px;padding:10px 12px}
+</style></head>
+<body>
+<div class="wrap">
+  <div class="left">
+    <div class="brand"><span class="mark">课</span><span>课后服务选课与经费管理</span></div>
+    <h1>让每一门课后服务课<br>都开得清、算得明</h1>
+    <p>课程发布 · 家长选课 · 名额与冲突校验 · 教师点名 · 课时结算 · 政策减免，一个系统跑完整个学期。</p>
+    <div class="stat">
+      <div><b>38</b><span>本学期开课</span></div>
+      <div><b>1,286</b><span>选课人次</span></div>
+      <div><b>412</b><span>已确认课时</span></div>
+    </div>
+  </div>
+  <div class="right">
+    <h2>账号登录</h2>
+    <div class="sub">教务管理员、任课教师、家长使用同一入口，登录后进入对应端</div>
+    <div class="f"><label>账号</label><div class="inp on">admin</div></div>
+    <div class="f"><label>密码</label><div class="inp">••••••••</div></div>
+    <div class="row"><span class="cb">✓</span>记住账号<a href="#">忘记密码？</a></div>
+    <button class="btn pri">登 录</button>
+    <div class="demo">演示账号：admin / admin123（教务）· teacher01 / 123456（教师）· parent01 / 123456（家长）</div>
+  </div>
+</div>
+</body></html>

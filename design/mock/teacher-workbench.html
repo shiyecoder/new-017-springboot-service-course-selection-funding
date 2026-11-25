@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>教师工作台 · 课后服务</title><link rel="stylesheet" href="base.css">
+<style>
+ .week{background:#fff;border-radius:10px;box-shadow:var(--shadow);padding:14px 18px;margin-bottom:16px;display:flex;gap:14px;align-items:center}
+ .week .d{flex:1;border-radius:8px;background:#F7FBFA;padding:10px 12px;font-size:12px;color:var(--t3)}
+ .week .d.today{background:rgba(59,125,196,.10);border:1px solid rgba(59,125,196,.3)}
+ .week .d b{display:block;font-size:14px;color:var(--t1);margin-bottom:4px}
+ .week .d em{font-style:normal;color:var(--info)}
+</style></head>
+<body>
+<div class="shell">
+  <aside class="side" id="side"></aside>
+  <div class="main">
+    <header class="top" id="top"></header>
+    <div class="content">
+      <div class="page-h">
+        <div><h1>我的工作台</h1><p>周明远老师，本周有 4 次课待上，另有 1 次课未确认课时</p></div>
+        <div class="r"><button class="btn pri">去点名</button></div>
+      </div>
+      <div class="week">
+        <div class="d today"><b>周一</b>机器人搭建<em> 16:30</em></div>
+        <div class="d"><b>周二</b>—</div>
+        <div class="d"><b>周三</b>—</div>
+        <div class="d"><b>周四</b>趣味编程<em> 15:40</em></div>
+        <div class="d"><b>周五</b>—</div>
+        <div class="d"><b>周六</b>社团加练<em> 09:00</em></div>
+      </div>
+      <div class="metrics" style="grid-template-columns:repeat(4,1fr);margin-bottom:16px">
+        <div class="metric"><div class="ic b">课</div><div><div class="v nums">3</div><div class="k">在授课程</div></div></div>
+        <div class="metric"><div class="ic">生</div><div><div class="v nums">62</div><div class="k">选课学生</div></div></div>
+        <div class="metric"><div class="ic g">时</div><div><div class="v nums">42</div><div class="k">已确认课时</div></div></div>
+        <div class="metric"><div class="ic o">费</div><div><div class="v nums">¥672</div><div class="k">本期待结算</div></div></div>
+      </div>
+      <div class="card">
+        <div class="card-h"><h2>待办：未确认课时</h2><div class="r"><span class="tag warn">1 条</span></div></div>
+        <table>
+          <thead><tr><th>课程</th><th>第几次</th><th>上课日期</th><th class="c">应到</th><th class="c">实到</th><th class="c">课时状态</th><th class="r">操作</th></tr></thead>
+          <tbody>
+            <tr><td><b style="color:var(--t1);font-weight:500">趣味编程 · Scratch</b></td><td class="nums">第 3 次</td><td class="nums">2026-03-12</td><td class="c nums">17</td><td class="c nums">17</td><td class="c"><span class="tag warn">待确认</span></td><td class="r"><span class="link">确认课时</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="shell.js"></script><script>Shell.teacher('workbench', '我的工作台')</script>
+</body></html>

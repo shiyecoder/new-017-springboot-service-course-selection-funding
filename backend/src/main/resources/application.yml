@@ -1,0 +1,58 @@
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  application:
+    name: after-school-service
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/new_017?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false&rewriteBatchedStatements=true
+    username: root
+    password: 123456
+    hikari:
+      maximum-pool-size: 12
+      minimum-idle: 2
+  # 演示环境未装 Redis 也能跑：TokenStore 首次连接失败后降级为进程内黑名单
+  redis:
+    host: 127.0.0.1
+    port: 6391
+    timeout: 800ms
+    lettuce:
+      pool:
+        max-active: 4
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 24MB
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+  mapper-locations: classpath*:/mapper/**/*.xml
+
+app:
+  jwt:
+    # 演示环境固定密钥，生产应放环境变量
+    secret: after-school-enrollment-settlement-system-jwt-secret-2026
+    expire-hours: 12
+  upload-dir: ./uploads
+
+logging:
+  level:
+    com.afterschool: info
+    root: warn

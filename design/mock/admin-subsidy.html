@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>减免审核 · 课后服务</title><link rel="stylesheet" href="base.css"></head>
+<body>
+<div class="shell">
+  <aside class="side" id="side"></aside>
+  <div class="main">
+    <header class="top" id="top"></header>
+    <div class="content">
+      <div class="page-h">
+        <div><h1>减免审核</h1><p>低保、建档立卡等政策减免申请，审核通过后按比例退费，已支付部分原路退回</p></div>
+        <div class="r"><button class="btn">导出减免名单</button></div>
+      </div>
+      <div class="card">
+        <div class="filters">
+          <div class="fi"><label>学生姓名</label><div class="ctl" style="color:var(--t4)">输入姓名</div></div>
+          <div class="fi"><label>减免类型</label><div class="ctl">全部类型 ▾</div></div>
+          <div class="fi"><label>审核状态</label><div class="ctl">待审 ▾</div></div>
+          <div class="fi"><label>有效学期</label><div class="ctl">2026 春季 ▾</div></div>
+          <div class="fi"><label>&nbsp;</label><button class="btn pri">查询</button></div>
+          <div class="fi"><label>&nbsp;</label><button class="btn">重置</button></div>
+        </div>
+        <table>
+          <thead><tr><th>学生</th><th>行政班</th><th>减免类型</th><th class="c">减免比例</th><th class="r">涉及金额</th><th class="c">证明材料</th><th>申请时间</th><th class="c">状态</th><th class="r">操作</th></tr></thead>
+          <tbody>
+            <tr><td><b style="color:var(--t1);font-weight:500">张一诺</b><div class="sub">家长：张伟</div></td><td>二年级(3)班</td><td>城乡低保</td><td class="c nums">100.00%</td><td class="r money">¥210.00</td>
+              <td class="c"><span class="tag brand">查看证明</span></td><td class="nums">2026-03-06 09:20</td><td class="c"><span class="tag warn">待审</span></td>
+              <td class="r"><span class="link">通过</span> <span style="color:var(--line)">|</span> <span class="link dan">驳回</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">赵梓涵</b><div class="sub">家长：赵峰</div></td><td>一年级(4)班</td><td>建档立卡</td><td class="c nums">50.00%</td><td class="r money">¥105.00</td>
+              <td class="c"><span class="tag brand">查看证明</span></td><td class="nums">2026-03-06 15:42</td><td class="c"><span class="tag warn">待审</span></td>
+              <td class="r"><span class="link">通过</span> <span style="color:var(--line)">|</span> <span class="link dan">驳回</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">孙梦琪</b><div class="sub">家长：孙磊</div></td><td>六年级(1)班</td><td>残疾学生</td><td class="c nums">100.00%</td><td class="r money">¥288.00</td>
+              <td class="c"><span class="tag brand">查看证明</span></td><td class="nums">2026-03-04 11:08</td><td class="c"><span class="tag ok">通过</span></td>
+              <td class="r"><span class="link">详情</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">周子轩</b><div class="sub">家长：周涛</div></td><td>四年级(3)班</td><td>城乡低保</td><td class="c nums">50.00%</td><td class="r money">¥90.00</td>
+              <td class="c"><span class="tag def">未上传</span></td><td class="nums">2026-03-03 17:35</td><td class="c"><span class="tag dan">驳回</span></td>
+              <td class="r"><span class="link">详情</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">吴佳怡</b><div class="sub">家长：吴强</div></td><td>三年级(2)班</td><td>特困供养</td><td class="c nums">100.00%</td><td class="r money">¥192.00</td>
+              <td class="c"><span class="tag brand">查看证明</span></td><td class="nums">2026-02-27 10:14</td><td class="c"><span class="tag ok">通过</span></td>
+              <td class="r"><span class="link">详情</span></td></tr>
+          </tbody>
+        </table>
+        <div class="pager"><span>共 47 条</span><span class="pg on">1</span><span class="pg">2</span><span class="pg">3</span><span class="pg">›</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="shell.js"></script><script>Shell.admin('subsidy', '减免审核')</script>
+</body></html>

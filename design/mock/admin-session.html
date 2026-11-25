@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>上课与考勤 · 课后服务</title><link rel="stylesheet" href="base.css">
+<style>
+ .drawer{width:420px;background:#fff;border-radius:10px;box-shadow:var(--shadow);padding:18px;margin-left:16px}
+ .drawer h3{font-size:15px;font-weight:600;color:var(--t1);margin-bottom:4px}
+ .drawer .s{font-size:12px;color:var(--t3);margin-bottom:14px}
+ .stu{display:flex;align-items:center;gap:10px;height:40px;border-bottom:1px solid #F1F5F3;font-size:13px}
+ .stu .box{width:16px;height:16px;border-radius:4px;border:1.5px solid var(--brand);background:var(--brand);color:#fff;display:grid;place-items:center;font-size:10px}
+ .stu .box.no{background:#fff;border-color:var(--t4)}
+ .flex{display:flex;align-items:flex-start}
+</style></head>
+<body>
+<div class="shell">
+  <aside class="side" id="side"></aside>
+  <div class="main">
+    <header class="top" id="top"></header>
+    <div class="content">
+      <div class="page-h">
+        <div><h1>上课与考勤</h1><p>教师每次课后登记实到人数并确认课时，确认后的课时才计入经费结算</p></div>
+        <div class="r"><button class="btn">导出课时表</button></div>
+      </div>
+      <div class="flex">
+        <div class="card" style="flex:1;min-width:0">
+          <div class="filters">
+            <div class="fi"><label>课程</label><div class="ctl">趣味编程 · Scratch ▾</div></div>
+            <div class="fi"><label>教师</label><div class="ctl">全部教师 ▾</div></div>
+            <div class="fi"><label>确认状态</label><div class="ctl">全部 ▾</div></div>
+            <div class="fi"><label>&nbsp;</label><button class="btn pri">查询</button></div>
+          </div>
+          <table>
+            <thead><tr><th class="c">第几次</th><th>上课日期</th><th>星期</th><th>课程</th><th class="c">应到</th><th class="c">实到</th><th class="c">状态</th><th class="r">操作</th></tr></thead>
+            <tbody>
+              <tr style="background:#E6F3EF"><td class="c nums">6</td><td class="nums">2026-04-02</td><td>周四</td><td>趣味编程 · Scratch</td><td class="c nums">18</td><td class="c nums">17</td><td class="c"><span class="tag ok">已确认</span></td><td class="r"><span class="link">名单</span></td></tr>
+              <tr><td class="c nums">5</td><td class="nums">2026-03-26</td><td>周四</td><td>趣味编程 · Scratch</td><td class="c nums">18</td><td class="c nums">18</td><td class="c"><span class="tag ok">已确认</span></td><td class="r"><span class="link">名单</span></td></tr>
+              <tr><td class="c nums">4</td><td class="nums">2026-03-19</td><td>周四</td><td>趣味编程 · Scratch</td><td class="c nums">18</td><td class="c nums">16</td><td class="c"><span class="tag ok">已确认</span></td><td class="r"><span class="link">名单</span></td></tr>
+              <tr><td class="c nums">3</td><td class="nums">2026-03-12</td><td>周四</td><td>趣味编程 · Scratch</td><td class="c nums">17</td><td class="c nums">17</td><td class="c"><span class="tag warn">待确认</span></td><td class="r"><span class="link">确认</span> <span style="color:var(--line)">|</span> <span class="link">名单</span></td></tr>
+              <tr><td class="c nums">2</td><td class="nums">2026-03-05</td><td>周四</td><td>趣味编程 · Scratch</td><td class="c nums">17</td><td class="c nums">15</td><td class="c"><span class="tag ok">已确认</span></td><td class="r"><span class="link">名单</span></td></tr>
+              <tr><td class="c nums">1</td><td class="nums">2026-02-26</td><td>周四</td><td>趣味编程 · Scratch</td><td class="c nums">16</td><td class="c nums">16</td><td class="c"><span class="tag ok">已确认</span></td><td class="r"><span class="link">名单</span></td></tr>
+            </tbody>
+          </table>
+          <div class="pager"><span>共 16 条</span><span class="pg on">1</span><span class="pg">2</span><span class="pg">›</span></div>
+        </div>
+        <div class="drawer">
+          <h3>第 6 次课 · 点名名单</h3>
+          <div class="s">2026-04-02 15:40 · 实到 17 / 应到 18</div>
+          <div class="stu"><span class="box">✓</span><span>王梓萱</span><span style="margin-left:auto;color:var(--t3)">三年级(2)班</span></div>
+          <div class="stu"><span class="box">✓</span><span>李沐阳</span><span style="margin-left:auto;color:var(--t3)">四年级(1)班</span></div>
+          <div class="stu"><span class="box">✓</span><span>张一诺</span><span style="margin-left:auto;color:var(--t3)">二年级(3)班</span></div>
+          <div class="stu"><span class="box no"></span><span style="color:var(--danger)">陈思远 · 缺席</span><span style="margin-left:auto;color:var(--t3)">五年级(2)班</span></div>
+          <div class="stu"><span class="box">✓</span><span>刘雨桐</span><span style="margin-left:auto;color:var(--t3)">三年级(1)班</span></div>
+          <div class="stu" style="border-bottom:none"><span class="box">✓</span><span>赵梓涵</span><span style="margin-left:auto;color:var(--t3)">一年级(4)班</span></div>
+          <div style="display:flex;gap:8px;margin-top:16px"><button class="btn" style="flex:1">取消</button><button class="btn pri" style="flex:1">提交点名</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="shell.js"></script><script>Shell.admin('session', '上课与考勤')</script>
+</body></html>

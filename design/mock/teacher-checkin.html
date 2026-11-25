@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>上课点名 · 课后服务</title><link rel="stylesheet" href="base.css">
+<style>
+ .quote{background:rgba(59,125,196,.07);border-left:3px solid var(--info);border-radius:6px;padding:12px 16px;font-size:13px;color:var(--t2);line-height:1.8;margin-bottom:16px}
+ .grid2{display:flex;gap:16px;align-items:flex-start}
+ .stu{display:flex;align-items:center;gap:10px;height:44px;border-bottom:1px solid #F1F5F3;font-size:13px}
+ .box{width:16px;height:16px;border-radius:4px;border:1.5px solid var(--info);background:var(--info);color:#fff;display:grid;place-items:center;font-size:10px}
+ .box.no{background:#fff;border-color:var(--t4)}
+</style></head>
+<body>
+<div class="shell">
+  <aside class="side" id="side"></aside>
+  <div class="main">
+    <header class="top" id="top"></header>
+    <div class="content">
+      <div class="page-h">
+        <div><h1>上课点名</h1><p>勾选实到学生后提交，缺席记录会自动留痕；提交后本次课时计入待结算</p></div>
+      </div>
+      <div class="quote">本次课：<b>趣味编程 · Scratch</b>　第 7 次课　2026-04-09（周四）15:40-16:20　应到 18 人</div>
+      <div class="grid2">
+        <div class="card" style="flex:1;min-width:0">
+          <div class="card-h"><h2>学生名单</h2><div class="r"><span style="font-size:13px;color:var(--t3)">已选 <b style="color:var(--info)" class="nums">17</b> / 18</span></div></div>
+          <div class="stu"><span class="box">✓</span><span>王梓萱</span><span style="margin-left:auto;color:var(--t3)">三年级(2)班</span></div>
+          <div class="stu"><span class="box">✓</span><span>李沐阳</span><span style="margin-left:auto;color:var(--t3)">四年级(1)班</span></div>
+          <div class="stu"><span class="box">✓</span><span>张一诺</span><span style="margin-left:auto;color:var(--t3)">二年级(3)班</span></div>
+          <div class="stu"><span class="box no"></span><span style="color:var(--t3)">陈思远 · 请假</span><span style="margin-left:auto;color:var(--t3)">五年级(2)班</span></div>
+          <div class="stu"><span class="box">✓</span><span>刘雨桐</span><span style="margin-left:auto;color:var(--t3)">三年级(1)班</span></div>
+          <div class="stu"><span class="box">✓</span><span>赵梓涵</span><span style="margin-left:auto;color:var(--t3)">一年级(4)班</span></div>
+          <div class="stu"><span class="box">✓</span><span>孙梦琪</span><span style="margin-left:auto;color:var(--t3)">六年级(1)班</span></div>
+          <div class="stu" style="border-bottom:none"><span class="box">✓</span><span>周子轩</span><span style="margin-left:auto;color:var(--t3)">四年级(3)班</span></div>
+          <div style="display:flex;gap:10px;margin-top:18px"><button class="btn" style="flex:1">全选</button><button class="btn" style="flex:1">全不选</button><button class="btn pri" style="flex:2">提交点名（实到 17 人）</button></div>
+        </div>
+        <div class="card" style="width:300px">
+          <div class="card-h"><h2>本课程进度</h2></div>
+          <div style="font-size:13px;color:var(--t3);line-height:2.1">
+            计划课时：<b style="color:var(--t1)">16 节</b><br>
+            已完成：<b style="color:var(--t1)">7 节</b><br>
+            已确认：<b style="color:var(--info)">6 节</b><br>
+            平均出勤：<b style="color:var(--t1)">94.6%</b>
+          </div>
+          <div class="bar" style="width:100%;margin-top:14px"><i style="width:44%;background:var(--info)"></i></div>
+          <div class="sub" style="margin-top:8px">已完成 44%，剩余 9 节</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="shell.js"></script><script>Shell.teacher('checkin', '上课点名')</script>
+</body></html>

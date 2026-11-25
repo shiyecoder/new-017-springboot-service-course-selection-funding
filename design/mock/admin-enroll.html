@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>选课管理 · 课后服务</title><link rel="stylesheet" href="base.css"></head>
+<body>
+<div class="shell">
+  <aside class="side" id="side"></aside>
+  <div class="main">
+    <header class="top" id="top"></header>
+    <div class="content">
+      <div class="page-h">
+        <div><h1>选课管理</h1><p>查看全部选课记录，处理退课与名额释放；选课截止后未缴费记录将自动释放名额</p></div>
+        <div class="r"><button class="btn">导出选课明细</button><button class="btn pri">批量释放名额</button></div>
+      </div>
+      <div class="metrics" style="grid-template-columns:repeat(4,1fr);margin-bottom:16px">
+        <div class="metric"><div class="ic">选</div><div><div class="v nums">1,286</div><div class="k">选课总人次</div></div></div>
+        <div class="metric"><div class="ic o">候</div><div><div class="v nums">63</div><div class="k">候补排队中</div></div></div>
+        <div class="metric"><div class="ic b">退</div><div><div class="v nums">47</div><div class="k">已退课</div></div></div>
+        <div class="metric"><div class="ic g">冲</div><div><div class="v nums">6</div><div class="k">时段冲突拦截</div></div></div>
+      </div>
+      <div class="card">
+        <div class="filters">
+          <div class="fi"><label>学生姓名</label><div class="ctl" style="color:var(--t4)">输入姓名搜索</div></div>
+          <div class="fi"><label>课程</label><div class="ctl">全部课程 ▾</div></div>
+          <div class="fi"><label>缴费状态</label><div class="ctl">全部 ▾</div></div>
+          <div class="fi"><label>选课时间</label><div class="ctl" style="min-width:240px">2026-02-01 ~ 2026-03-31</div></div>
+          <div class="fi"><label>&nbsp;</label><button class="btn pri">查询</button></div>
+        </div>
+        <table>
+          <thead><tr><th>学生</th><th>行政班</th><th>课程</th><th>上课时段</th><th class="r">应缴</th><th class="c">缴费状态</th><th>选课时间</th><th class="r">操作</th></tr></thead>
+          <tbody>
+            <tr><td><b style="color:var(--t1);font-weight:500">王梓萱</b><div class="sub">家长：王海涛</div></td><td>三年级(2)班</td><td>趣味编程 · Scratch</td><td>周四 15:40-16:20</td>
+              <td class="r money">¥192.00</td><td class="c"><span class="tag ok">已缴</span></td><td class="nums">2026-02-18 09:12</td><td class="r"><span class="link">详情</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">李沐阳</b><div class="sub">家长：李静</div></td><td>四年级(1)班</td><td>校园篮球训练营</td><td>周三 16:30-17:10</td>
+              <td class="r money">¥180.00</td><td class="c"><span class="tag warn">未缴</span></td><td class="nums">2026-02-19 14:37</td><td class="r"><span class="link">释放名额</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">张一诺</b><div class="sub">家长：张伟</div></td><td>二年级(3)班</td><td>国画启蒙</td><td>周二 15:40-16:20</td>
+              <td class="r money">¥210.00</td><td class="c"><span class="tag info">已减免</span></td><td class="nums">2026-02-20 10:05</td><td class="r"><span class="link">详情</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">陈思远</b><div class="sub">家长：陈立</div></td><td>五年级(2)班</td><td>机器人搭建</td><td>周一 16:30-17:10</td>
+              <td class="r money">¥320.00</td><td class="c"><span class="tag ok">已缴</span></td><td class="nums">2026-02-21 08:48</td><td class="r"><span class="link">详情</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">刘雨桐</b><div class="sub">家长：刘敏</div></td><td>三年级(1)班</td><td>合唱团进阶</td><td>周五 15:40-16:20</td>
+              <td class="r money">¥128.00</td><td class="c"><span class="tag def">已退</span></td><td class="nums">2026-02-22 19:22</td><td class="r"><span class="link">详情</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">赵梓涵</b><div class="sub">家长：赵峰</div></td><td>一年级(4)班</td><td>国画启蒙</td><td>周二 15:40-16:20</td>
+              <td class="r money">¥210.00</td><td class="c"><span class="tag warn">候补中</span></td><td class="nums">2026-03-02 11:15</td><td class="r"><span class="link">调整为正式</span></td></tr>
+          </tbody>
+        </table>
+        <div class="pager"><span>共 1,286 条</span><span class="pg">‹</span><span class="pg on">1</span><span class="pg">2</span><span class="pg">3</span><span class="pg">…</span><span class="pg">129</span><span class="pg">›</span><span class="ctl sm" style="height:32px;min-width:96px;display:flex;align-items:center;padding:0 10px;border:1px solid var(--line);border-radius:6px">10 条/页 ▾</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="shell.js"></script><script>Shell.admin('enroll', '选课管理')</script>
+</body></html>

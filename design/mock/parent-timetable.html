@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>课表 · 课后服务</title><link rel="stylesheet" href="base.css">
+<style>
+ .tt{background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:18px}
+ .tt table{width:100%;border-collapse:separate;border-spacing:8px}
+ .tt th{background:#fff;border:none;color:var(--t3);font-size:12px;text-align:center;height:30px}
+ .tt td{background:#F7FBFA;border-radius:8px;height:92px;vertical-align:top;padding:10px;border:none;font-size:12px}
+ .tt td.has{background:rgba(46,125,107,.09)}
+ .tt td.has b{display:block;color:var(--brand);font-size:13px;margin-bottom:6px}
+ .tt td.has span{color:var(--t3)}
+</style></head>
+<body>
+<div id="pcontent">
+  <div style="display:flex;align-items:center;margin-bottom:18px">
+    <div><h1 style="font-size:22px;color:var(--t1);font-weight:600">本周课表</h1>
+      <p style="font-size:13px;color:var(--t3);margin-top:6px">王梓萱 · 三年级(2)班 · 2026-04-06 至 2026-04-12（第 7 周）</p></div>
+    <div style="margin-left:auto;display:flex;gap:8px"><button class="btn">‹ 上一周</button><button class="btn">下一周 ›</button></div>
+  </div>
+  <div class="tt">
+    <table>
+      <thead><tr><th>时段</th><th>周一</th><th>周二</th><th>周三</th><th>周四</th><th>周五</th></tr></thead>
+      <tbody>
+        <tr>
+          <td style="background:#fff;text-align:center;padding-top:38px;color:var(--t3)">15:40<br>-16:20</td>
+          <td></td>
+          <td class="has"><b>国画启蒙</b><span>陈雅琴 · 美术教室 2</span></td>
+          <td></td>
+          <td class="has"><b>趣味编程 · Scratch</b><span>周明远 · 计算机教室</span></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td style="background:#fff;text-align:center;padding-top:38px;color:var(--t3)">16:30<br>-17:10</td>
+          <td></td><td></td><td></td><td></td><td></td>
+        </tr>
+      </tbody>
+    </table>
+    <div style="display:flex;gap:24px;font-size:12px;color:var(--t3);padding:10px 8px 0">
+      <span>本学期共 2 门课 · 每周 2 节 · 已上 11 节 · 剩余 19 节</span>
+      <span style="margin-left:auto">课表由选课结果自动生成，退课后立即更新</span>
+    </div>
+  </div>
+</div>
+<script src="shell.js"></script><script>Shell.parent('timetable')</script>
+</body></html>

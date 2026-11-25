@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>缴费 · 课后服务</title><link rel="stylesheet" href="base.css">
+<style>
+ .pay{display:flex;gap:20px;align-items:flex-start}
+ .bill{flex:1;background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:20px}
+ .bill h3{font-size:16px;color:var(--t1);font-weight:600;margin-bottom:14px}
+ .item{display:flex;align-items:center;padding:13px 0;border-bottom:1px solid #F1F5F3;font-size:14px}
+ .item .n{flex:1;color:var(--t2)}
+ .item .n small{display:block;color:var(--t3);font-size:12px;margin-top:3px}
+ .item b{color:var(--t1);font-variant-numeric:tabular-nums}
+ .total{display:flex;align-items:center;margin-top:16px;padding-top:16px;border-top:1px dashed var(--line)}
+ .total .l{font-size:14px;color:var(--t3)}
+ .total .v{margin-left:auto;font-size:26px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+ .sidecard{width:320px;background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:20px}
+ .sidecard h3{font-size:15px;color:var(--t1);font-weight:600;margin-bottom:14px}
+ .meth{display:flex;align-items:center;gap:10px;height:52px;border:1px solid var(--line);border-radius:10px;padding:0 14px;margin-bottom:10px;font-size:13px}
+ .meth.on{border-color:var(--brand);background:var(--brand-100)}
+ .meth .r{width:16px;height:16px;border-radius:50%;border:2px solid var(--brand);margin-left:auto;display:grid;place-items:center}
+ .meth .r i{width:8px;height:8px;border-radius:50%;background:var(--brand)}
+</style></head>
+<body>
+<div id="pcontent">
+  <div style="margin-bottom:18px"><h1 style="font-size:22px;color:var(--t1);font-weight:600">缴费</h1>
+    <p style="font-size:13px;color:var(--t3);margin-top:6px">按本学期已选课程生成账单，减免金额已自动抵扣</p></div>
+  <div class="pay">
+    <div class="bill">
+      <h3>待缴账单（2 门课程）</h3>
+      <div class="item"><div class="n">趣味编程 · Scratch<small>16 课时 × ¥12.00 · 周明远</small></div><b>¥192.00</b></div>
+      <div class="item"><div class="n">国画启蒙<small>14 课时 × ¥15.00 · 陈雅琴　已减免 1 项</small></div><b>¥182.00</b></div>
+      <div class="item" style="border-bottom:none"><div class="n" style="color:var(--ok)">低保家庭减免<small>减免比例 100%，直接抵扣</small></div><b style="color:var(--ok)">- ¥28.00</b></div>
+      <div class="total"><span class="l">应付合计</span><span class="v">¥374.00</span></div>
+    </div>
+    <div class="sidecard">
+      <h3>支付方式</h3>
+      <div class="meth on">微信支付<span class="r"><i></i></span></div>
+      <div class="meth">支付宝<span class="r" style="border-color:var(--t4)"></span></div>
+      <div class="meth">校园卡余额（¥0.00）<span class="r" style="border-color:var(--t4)"></span></div>
+      <button class="btn pri" style="width:100%;justify-content:center;margin-top:8px">确认支付 ¥374.00</button>
+      <p style="font-size:12px;color:var(--t3);line-height:1.9;margin-top:14px">
+        缴费后可在「我的选课」查看状态。<br>
+        选课截止前未缴费的课程将释放名额给候补学生。
+      </p>
+    </div>
+  </div>
+</div>
+<script src="shell.js"></script><script>Shell.parent('pay')</script>
+</body></html>

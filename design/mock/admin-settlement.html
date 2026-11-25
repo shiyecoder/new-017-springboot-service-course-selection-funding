@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>经费结算 · 课后服务</title><link rel="stylesheet" href="base.css"></head>
+<body>
+<div class="shell">
+  <aside class="side" id="side"></aside>
+  <div class="main">
+    <header class="top" id="top"></header>
+    <div class="content">
+      <div class="page-h">
+        <div><h1>经费结算</h1><p>按教师汇总已确认课时与金额，学期末一键生成结算表并导出 Excel</p></div>
+        <div class="r"><button class="btn">导出 Excel</button><button class="btn pri">生成本学期结算</button></div>
+      </div>
+      <div class="metrics" style="grid-template-columns:repeat(4,1fr);margin-bottom:16px">
+        <div class="metric"><div class="ic">时</div><div><div class="v nums">412</div><div class="k">已确认课时（节）</div></div></div>
+        <div class="metric"><div class="ic o">额</div><div><div class="v nums">¥5,986</div><div class="k">应结算金额</div></div></div>
+        <div class="metric"><div class="ic b">教</div><div><div class="v nums">12</div><div class="k">涉及教师</div></div></div>
+        <div class="metric"><div class="ic g">发</div><div><div class="v nums">7</div><div class="k">已发放</div></div></div>
+      </div>
+      <div class="card">
+        <div class="filters">
+          <div class="fi"><label>学期</label><div class="ctl">2026 春季学期 ▾</div></div>
+          <div class="fi"><label>教师</label><div class="ctl">全部教师 ▾</div></div>
+          <div class="fi"><label>状态</label><div class="ctl">全部状态 ▾</div></div>
+          <div class="fi"><label>&nbsp;</label><button class="btn pri">查询</button></div>
+        </div>
+        <table>
+          <thead><tr><th>教师</th><th>课程</th><th>课程类别</th><th class="c">实际课时</th><th class="r">课时单价</th><th class="r">结算金额</th><th class="c">状态</th><th class="r">操作</th></tr></thead>
+          <tbody>
+            <tr><td><b style="color:var(--t1);font-weight:500">周明远</b><div class="sub">外聘 · 未来星科技教育</div></td><td>趣味编程 · Scratch</td><td>科技</td><td class="c nums">16</td><td class="r money">¥12.00</td><td class="r money">¥192.00</td><td class="c"><span class="tag ok">已发放</span></td><td class="r"><span class="link">明细</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">周明远</b><div class="sub">外聘 · 未来星科技教育</div></td><td>机器人搭建</td><td>科技</td><td class="c nums">14</td><td class="r money">¥20.00</td><td class="r money">¥280.00</td><td class="c"><span class="tag warn">待确认</span></td><td class="r"><span class="link">明细</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">陈雅琴</b><div class="sub">校内 · 美术组</div></td><td>国画启蒙</td><td>艺术</td><td class="c nums">14</td><td class="r money">¥15.00</td><td class="r money">¥210.00</td><td class="c"><span class="tag ok">已发放</span></td><td class="r"><span class="link">明细</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">赵启明</b><div class="sub">校内 · 体育组</div></td><td>校园篮球训练营</td><td>体育</td><td class="c nums">18</td><td class="r money">¥10.00</td><td class="r money">¥180.00</td><td class="c"><span class="tag ok">已发放</span></td><td class="r"><span class="link">明细</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">何雨欣</b><div class="sub">校内 · 音乐组</div></td><td>合唱团进阶</td><td>艺术</td><td class="c nums">16</td><td class="r money">¥8.00</td><td class="r money">¥128.00</td><td class="c"><span class="tag warn">待确认</span></td><td class="r"><span class="link">明细</span></td></tr>
+            <tr><td><b style="color:var(--t1);font-weight:500">孙婉如</b><div class="sub">校内 · 语文组</div></td><td>硬笔书法</td><td>艺术</td><td class="c nums">12</td><td class="r money">¥9.00</td><td class="r money">¥108.00</td><td class="c"><span class="tag ok">已发放</span></td><td class="r"><span class="link">明细</span></td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="3" style="font-weight:600;color:var(--t1);background:#F7FAF8">合计</td><td class="c nums" style="background:#F7FAF8;font-weight:600">90</td><td style="background:#F7FAF8"></td><td class="r money" style="background:#F7FAF8">¥1,098.00</td><td colspan="2" style="background:#F7FAF8"></td></tr></tfoot>
+        </table>
+        <div class="pager"><span>共 26 条</span><span class="pg on">1</span><span class="pg">2</span><span class="pg">3</span><span class="pg">›</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="shell.js"></script><script>Shell.admin('settlement', '经费结算')</script>
+</body></html>
